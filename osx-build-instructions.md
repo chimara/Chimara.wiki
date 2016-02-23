@@ -8,10 +8,15 @@ Use homebrew to install these:
  - automake
  - autoconf
  - gobject-introspection
+ - texinfo
 
 Force homebrew to link libffi:
 
     brew link --force libffi
+
+Force homebrew to link texinfo:
+
+    brew link --overwrite --force texinfo
 
 Now we can generate the `configure` script:
 
@@ -20,3 +25,7 @@ Now we can generate the `configure` script:
 I haven't got gstreamer to work yet, so:
 
     ./configure --without-sound
+
+Now build it:
+
+    make
