@@ -7,6 +7,7 @@ Use homebrew to install these:
  - GTK3
  - automake
  - autoconf
+ - libtool
  - gobject-introspection
  - texinfo
 
@@ -29,3 +30,8 @@ I haven't got gstreamer to work yet, so:
 Now build it:
 
     make
+
+The GDB debugger is no longer the default on OSX. It can be installed through homebrew, but it requires a code-signing step in order to use it. OSX moved to LLDB instead, which is easier to use on this platform.
+To start the player in a debugger:
+
+    glibtool --mode=execute lldb player/.libs/chimara
