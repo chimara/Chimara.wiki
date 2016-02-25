@@ -1,5 +1,6 @@
 A list of the build dependencies:
 
+```
 autoconf
 automake
 libtool
@@ -10,3 +11,4 @@ libgstreamer-plugins-base1.0-0
 libgstreamer-plugins-good1.0-0
 libgstreamer-plugins-bad1.0-0
 gobject-introspection
+```
