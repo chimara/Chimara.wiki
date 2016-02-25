@@ -13,4 +13,5 @@ libgstreamer-plugins-bad1.0-0
 gobject-introspection
 libgirepository1.0-dev
 texinfo
+bison
 ```
