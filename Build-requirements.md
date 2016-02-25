@@ -11,4 +11,5 @@ libgstreamer-plugins-base1.0-0
 libgstreamer-plugins-good1.0-0
 libgstreamer-plugins-bad1.0-0
 gobject-introspection
+libgirepository1.0-dev
 ```
